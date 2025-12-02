@@ -1,0 +1,45 @@
+[
+  {
+    "id": "reco_001",
+    "title": "Увеличить бюджет в GEO: US",
+    "impact": "+12% CTR",
+    "reason": {
+      "fact": "CTR вырос на 15% за последние 7 дней",
+      "threshold": 10,
+      "direction": "up",
+      "confidence": 0.92
+    },
+    "sources": [
+      "Meta Ads",
+      "Google Analytics"
+    ]
+  },
+  {
+    "id": "reco_002",
+    "title": "Снизить ставки по кампании A",
+    "impact": "-8% eCPC",
+    "reason": {
+      "fact": "eCPC снизился ниже $0.50",
+      "threshold": 0.5,
+      "direction": "down",
+      "confidence": 0.87
+    },
+    "sources": [
+      "Facebook Ads Library"
+    ]
+  },
+  {
+    "id": "reco_003",
+    "title": "Перераспределить трафик в GEO: BR",
+    "impact": "+5% CR",
+    "reason": {
+      "fact": "CR стабилен на уровне 4%",
+      "threshold": 4,
+      "direction": "flat",
+      "confidence": 0.76
+    },
+    "sources": [
+      "Internal Data Mart"
+    ]
+  }
+]

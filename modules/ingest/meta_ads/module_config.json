@@ -1,0 +1,16 @@
+{
+  "name": "meta_ads_mock",
+  "version": "1.0.0",
+  "category": "ingest",
+  "entrypoints": [
+    "ingest"
+  ],
+  "inputs": [
+    "local_file"
+  ],
+  "outputs": [
+    "unified_df"
+  ],
+  "requirements": [],
+  "secrets": []
+}

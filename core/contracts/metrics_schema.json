@@ -1,0 +1,43 @@
+{
+  "description": "Affiliate Analytics Assistant Core metrics schema v0.2",
+  "primary_key": [
+    "source",
+    "geo",
+    "topic",
+    "date"
+  ],
+  "fields": {
+    "source": {
+      "type": "string"
+    },
+    "geo": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "YYYY-MM-DD"
+    },
+    "interest_index": {
+      "type": "number",
+      "min": 0.0
+    },
+    "new_creatives": {
+      "type": "number"
+    },
+    "ctr": {
+      "type": "number"
+    },
+    "cpc": {
+      "type": "number"
+    },
+    "cpm": {
+      "type": "number"
+    },
+    "cr": {
+      "type": "number"
+    }
+  }
+}

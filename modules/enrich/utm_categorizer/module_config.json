@@ -1,0 +1,16 @@
+{
+  "name": "utm_categorizer",
+  "version": "1.0.0",
+  "category": "enrich",
+  "entrypoints": [
+    "enrich"
+  ],
+  "inputs": [
+    "unified_df"
+  ],
+  "outputs": [
+    "enriched_df"
+  ],
+  "requirements": [],
+  "secrets": []
+}

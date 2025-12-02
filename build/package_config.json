@@ -1,0 +1,33 @@
+{
+  "archive_name_template": "AAA_{version}.zip",
+  "includes": [
+    "run_windows.bat",
+    "run_mac.sh",
+    "run_linux.sh",
+    "**/*"
+  ],
+  "excludes": [
+    "dashboard/**",
+    "ui/**",
+    "data/raw/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+    ".git/**",
+    ".gitignore",
+    ".gitattributes",
+    ".venv/**",
+    "venv/**",
+    "node_modules/**",
+    ".idea/**",
+    ".vscode/**",
+    ".DS_Store",
+    ".pytest_cache/**",
+    ".mypy_cache/**",
+    "dist/**",
+    "build/**",
+    "reports/lighthouse/**",
+    "reports/qa_e2e_LAST.json",
+    "reports/qa_metrics_LAST.json",
+    "snapshots/**"
+  ]
+}

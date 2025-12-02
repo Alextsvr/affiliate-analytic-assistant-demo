@@ -1,0 +1,18 @@
+# venv / caches
+.venv/
+**/__pycache__/
+
+# build artifacts
+dist/
+artifacts/
+*.zip
+*.log
+*.tmp
+*.bak
+
+# data heavies
+data/raw/
+*.parquet
+
+# runtime logs
+logs/
